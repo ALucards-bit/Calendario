@@ -7,57 +7,62 @@
     <title>Feriados e Calendário 2026–2027 • Manaus / AM</title>
     <link rel="manifest" href="manifest.webmanifest">
     <meta name="application-name" content="Feriados Manaus 2026–2027">
-    <meta name="theme-color" content="#4f46e5" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#181b28" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" id="metaTheme" content="#f5f2ea">
+    <script>(function(){try{var t=localStorage.getItem("feriados_tema");if(["papel","floresta","grafite","rionegro"].indexOf(t)<0){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"grafite":"papel";}document.documentElement.setAttribute("data-tema",t);}catch(e){}})();</script>
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Feriados Manaus">
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <link rel="apple-touch-icon" href="icon-192.png">
     <style>
-        :root {
-            --bg-color: #f4f6fb;
-            --card-bg: #ffffff;
-            --text-primary: #111827;
-            --text-secondary: #4b5563;
-            --border: #e2e8f0;
-            --accent: #6366f1;
-            --accent-2: #ec4899;
-            --hero-grad: linear-gradient(135deg, #4f46e5 0%, #9333ea 52%, #ec4899 100%);
-            --badge-nac-bg: #dbeafe;
-            --badge-nac-text: #1d4ed8;
-            --badge-nac-glow: rgba(59, 130, 246, 0.35);
-            --badge-est-bg: #d1fae5;
-            --badge-est-text: #047857;
-            --badge-est-glow: rgba(16, 185, 129, 0.35);
-            --badge-mun-bg: #ffedd5;
-            --badge-mun-text: #c2410c;
-            --badge-mun-glow: rgba(249, 115, 22, 0.35);
-            --weekend-text: #94a3b8;
-            --today-ring: #f43f5e;
-            --card-shadow: 0 4px 14px -2px rgba(15, 23, 42, 0.06);
+        /* ===== Temas (4): flat, sem gradientes e sem brilho ===== */
+        :root, :root[data-tema="papel"] {
+            color-scheme: light;
+            --bg-color: #f5f2ea; --card-bg: #fffdf8; --text-primary: #2a2620; --text-secondary: #6b6458; --border: #e3ddcf;
+            --accent: #9a4a24; --accent-rgb: 154, 74, 36; --on-accent: #ffffff;
+            --hero-bg: #9a4a24; --hero-text: #ffffff; --hero-bar: #f1d9a8;
+            --warn: #a8641a; --warn-text: #ffffff;
+            --badge-nac-bg: #e4ebf4; --badge-nac-text: #25507f;
+            --badge-est-bg: #e2eee5; --badge-est-text: #2a6640;
+            --badge-mun-bg: #f5e7d8; --badge-mun-text: #94491a;
+            --weekend-text: #a39a8a; --today-ring: #9a4a24;
+            --card-shadow: 0 1px 2px rgba(42, 38, 32, 0.08);
         }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg-color: #0f111a;
-                --card-bg: #181b28;
-                --text-primary: #f8fafc;
-                --text-secondary: #94a3b8;
-                --border: #282d42;
-                --accent: #818cf8;
-                --accent-2: #f472b6;
-                --hero-grad: linear-gradient(135deg, #3730a3 0%, #7e22ce 52%, #be185d 100%);
-                --badge-nac-bg: rgba(59, 130, 246, 0.22);
-                --badge-nac-text: #60a5fa;
-                --badge-est-bg: rgba(16, 185, 129, 0.22);
-                --badge-est-text: #34d399;
-                --badge-mun-bg: rgba(249, 115, 22, 0.22);
-                --badge-mun-text: #fb923c;
-                --weekend-text: #475569;
-                --today-ring: #fb7185;
-                --card-shadow: 0 6px 18px -2px rgba(0, 0, 0, 0.45);
-            }
+        :root[data-tema="floresta"] {
+            color-scheme: light;
+            --bg-color: #eff2ec; --card-bg: #fbfcfa; --text-primary: #1f2a24; --text-secondary: #5a665e; --border: #d8dfd6;
+            --accent: #2c6249; --accent-rgb: 44, 98, 73; --on-accent: #ffffff;
+            --hero-bg: #2c6249; --hero-text: #ffffff; --hero-bar: #d4e8b8;
+            --warn: #9a6a12; --warn-text: #ffffff;
+            --badge-nac-bg: #e4ebf4; --badge-nac-text: #25507f;
+            --badge-est-bg: #dcebdf; --badge-est-text: #23603a;
+            --badge-mun-bg: #f5e7d8; --badge-mun-text: #94491a;
+            --weekend-text: #9aa59d; --today-ring: #2c6249;
+            --card-shadow: 0 1px 2px rgba(31, 42, 36, 0.08);
+        }
+        :root[data-tema="grafite"] {
+            color-scheme: dark;
+            --bg-color: #16181b; --card-bg: #1e2125; --text-primary: #ececea; --text-secondary: #9a9ea5; --border: #2f343a;
+            --accent: #e0b050; --accent-rgb: 224, 176, 80; --on-accent: #1a1a1a;
+            --hero-bg: #2d3238; --hero-text: #ffffff; --hero-bar: #e0b050;
+            --warn: #d49a3a; --warn-text: #1a1a1a;
+            --badge-nac-bg: rgba(110, 160, 225, 0.16); --badge-nac-text: #9bbcea;
+            --badge-est-bg: rgba(120, 195, 140, 0.16); --badge-est-text: #98d3a8;
+            --badge-mun-bg: rgba(235, 155, 85, 0.16); --badge-mun-text: #ecaa72;
+            --weekend-text: #5f656d; --today-ring: #e0b050;
+            --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+        }
+        :root[data-tema="rionegro"] {
+            color-scheme: dark;
+            --bg-color: #0f1b20; --card-bg: #152329; --text-primary: #e6eeee; --text-secondary: #8fa5a8; --border: #243840;
+            --accent: #6fc3b2; --accent-rgb: 111, 195, 178; --on-accent: #0c1a1d;
+            --hero-bg: #1c4a52; --hero-text: #ffffff; --hero-bar: #8fd8c6;
+            --warn: #d49a3a; --warn-text: #1a1a1a;
+            --badge-nac-bg: rgba(110, 160, 225, 0.16); --badge-nac-text: #9bbcea;
+            --badge-est-bg: rgba(120, 195, 140, 0.16); --badge-est-text: #98d3a8;
+            --badge-mun-bg: rgba(235, 155, 85, 0.16); --badge-mun-text: #ecaa72;
+            --weekend-text: #587076; --today-ring: #6fc3b2;
+            --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
         }
 
         * {
@@ -98,27 +103,17 @@
         }
 
         .brand-dot {
-            width: 14px;
-            height: 14px;
-            border-radius: 50%;
-            background: var(--hero-grad);
-            box-shadow: 0 0 12px var(--accent-2);
-            animation: pulseDot 2.4s infinite ease-in-out;
-        }
-
-        @keyframes pulseDot {
-            0%, 100% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.25); opacity: 0.75; }
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+            background: var(--accent);
         }
 
         h1 {
             font-size: 1.45rem;
             font-weight: 800;
             letter-spacing: -0.02em;
-            background: var(--hero-grad);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
+            color: var(--text-primary);
         }
 
         .header-actions {
@@ -154,12 +149,12 @@
 
         /* Hero Card Vibrante com Barra de Progresso do Ano */
         .next-holiday-card {
-            background: var(--hero-grad);
-            color: #ffffff;
+            background: var(--hero-bg);
+            color: var(--hero-text);
             padding: 20px 22px;
             border-radius: 16px;
             margin-bottom: 22px;
-            box-shadow: 0 12px 28px -6px rgba(99, 102, 241, 0.45);
+            box-shadow: var(--card-shadow);
             position: relative;
             overflow: hidden;
         }
@@ -224,7 +219,7 @@
         .progress-fill {
             height: 100%;
             width: 0%;
-            background: #fde047;
+            background: var(--hero-bar);
             border-radius: 999px;
             transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
         }
@@ -259,9 +254,9 @@
         }
 
         .tab-btn.active {
-            background: var(--hero-grad);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+            background: var(--accent);
+            color: var(--on-accent);
+            box-shadow: none;
         }
 
         .view-section {
@@ -308,7 +303,7 @@
 
         .search-box:focus {
             border-color: var(--accent);
-            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+            box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.18);
         }
 
         .kbd-hint {
@@ -349,10 +344,10 @@
         }
 
         .pill.active {
-            background: var(--hero-grad);
-            color: #ffffff;
+            background: var(--accent);
+            color: var(--on-accent);
             border-color: transparent;
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+            box-shadow: none;
         }
 
         /* Cartões da Lista com Microinterações */
@@ -377,13 +372,13 @@
             transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, border-color 0.18s ease;
         }
 
-        .holiday-item[data-cat~="nacional"] { border-left-color: #3b82f6; }
-        .holiday-item[data-cat~="estadual"] { border-left-color: #10b981; }
-        .holiday-item[data-cat="municipal"] { border-left-color: #f97316; }
+        .holiday-item[data-cat~="nacional"] { border-left-color: var(--badge-nac-text); }
+        .holiday-item[data-cat~="estadual"] { border-left-color: var(--badge-est-text); }
+        .holiday-item[data-cat="municipal"] { border-left-color: var(--badge-mun-text); }
 
         .holiday-item:hover {
             transform: translateX(4px) translateY(-1px);
-            box-shadow: 0 8px 20px -4px rgba(99, 102, 241, 0.22);
+            box-shadow: 0 8px 20px -4px rgba(var(--accent-rgb), 0.22);
         }
 
         .holiday-item.hidden {
@@ -430,8 +425,8 @@
         }
 
         .tag-emenda {
-            background: linear-gradient(135deg, #f59e0b, #ef4444);
-            color: #ffffff;
+            background: var(--warn);
+            color: var(--warn-text);
             font-size: 0.68rem;
             font-weight: 800;
             padding: 2px 8px;
@@ -603,19 +598,16 @@
         .day-cell.feriado-nacional {
             background: var(--badge-nac-bg);
             color: var(--badge-nac-text);
-            box-shadow: 0 2px 8px var(--badge-nac-glow);
         }
 
         .day-cell.feriado-estadual {
             background: var(--badge-est-bg);
             color: var(--badge-est-text);
-            box-shadow: 0 2px 8px var(--badge-est-glow);
         }
 
         .day-cell.feriado-municipal {
             background: var(--badge-mun-bg);
             color: var(--badge-mun-text);
-            box-shadow: 0 2px 8px var(--badge-mun-glow);
         }
 
         .month-holidays-footer {
@@ -663,8 +655,8 @@
         }
 
         .modal-header {
-            background: var(--hero-grad);
-            color: #ffffff;
+            background: var(--hero-bg);
+            color: var(--hero-text);
             padding: 18px 20px;
             display: flex;
             justify-content: space-between;
@@ -711,8 +703,8 @@
 
         .btn-primary {
             flex: 1;
-            background: var(--hero-grad);
-            color: #ffffff;
+            background: var(--accent);
+            color: var(--on-accent);
             border: none;
             padding: 10px 14px;
             border-radius: 10px;
@@ -900,8 +892,57 @@
             transition: background 0.16s ease, color 0.16s ease;
         }
         .year-btn:hover { color: var(--text-primary); }
-        .year-btn.active { background: var(--hero-grad); color: #ffffff; }
+        .year-btn.active { background: var(--accent); color: var(--on-accent); }
         @media print { .year-switch { display: none !important; } }
+
+        /* Seletor de tema */
+        .theme-switch { display: inline-flex; align-items: center; gap: 8px; padding: 0 4px; }
+        .theme-dot {
+            width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--border);
+            cursor: pointer; padding: 0;
+        }
+        .theme-dot[data-tema="papel"] { background: linear-gradient(135deg, #f5f2ea 50%, #9a4a24 50%); }
+        .theme-dot[data-tema="floresta"] { background: linear-gradient(135deg, #eff2ec 50%, #2c6249 50%); }
+        .theme-dot[data-tema="grafite"] { background: linear-gradient(135deg, #16181b 50%, #e0b050 50%); }
+        .theme-dot[data-tema="rionegro"] { background: linear-gradient(135deg, #0f1b20 50%, #6fc3b2 50%); }
+        .theme-dot.active { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+        /* Notas nas datas */
+        .day-cell[data-iso] { cursor: pointer; position: relative; }
+        .day-cell[data-iso]:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+        .day-cell[data-iso]:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+        .day-cell.has-note::after {
+            content: ""; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%);
+            width: 5px; height: 5px; border-radius: 50%; background: var(--accent);
+        }
+        .note-count {
+            font-size: 0.7rem; font-weight: 700; color: var(--accent);
+            border: 1px solid var(--accent); padding: 1px 8px; border-radius: 999px;
+        }
+        .note-count[hidden] { display: none; }
+        .modal-holiday { display: flex; flex-direction: column; gap: 12px; }
+        .notes-block { display: flex; flex-direction: column; gap: 8px; }
+        .modal-holiday + .notes-block { border-top: 1px solid var(--border); padding-top: 14px; }
+        .notes-title { font-weight: 800; font-size: 0.9rem; color: var(--accent); }
+        .notes-list { list-style: none; display: flex; flex-direction: column; gap: 6px; max-height: 190px; overflow-y: auto; }
+        .notes-list li {
+            display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
+            background: var(--bg-color); border: 1px solid var(--border); border-radius: 8px;
+            padding: 8px 10px; font-size: 0.88rem; white-space: pre-wrap; word-break: break-word;
+        }
+        .notes-empty { font-size: 0.84rem; color: var(--text-secondary); }
+        .note-del {
+            background: transparent; border: none; color: var(--text-secondary); cursor: pointer;
+            font-size: 1rem; line-height: 1; padding: 0 2px; flex: none;
+        }
+        .note-del:hover { color: var(--text-primary); }
+        #noteInput {
+            width: 100%; resize: vertical; min-height: 70px; padding: 9px 11px; border-radius: 8px;
+            border: 1px solid var(--border); background: var(--bg-color); color: var(--text-primary);
+            font-size: 0.9rem;
+        }
+        #noteInput:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+        @media print { .theme-switch, .note-count { display: none !important; } .day-cell.has-note::after { display: none; } }
     </style>
 </head>
 <body>
@@ -917,11 +958,17 @@
             <h1 id="tituloAno">Feriados 2026 • Manaus / AM</h1>
         </div>
         <div class="header-actions">
+            <div class="theme-switch" id="themeSwitch" role="radiogroup" aria-label="Tema">
+                <button type="button" class="theme-dot" data-tema="papel" role="radio" aria-checked="false" aria-label="Tema Papel" title="Papel"></button>
+                <button type="button" class="theme-dot" data-tema="floresta" role="radio" aria-checked="false" aria-label="Tema Floresta" title="Floresta"></button>
+                <button type="button" class="theme-dot" data-tema="grafite" role="radio" aria-checked="false" aria-label="Tema Grafite" title="Grafite"></button>
+                <button type="button" class="theme-dot" data-tema="rionegro" role="radio" aria-checked="false" aria-label="Tema Rio Negro" title="Rio Negro"></button>
+            </div>
             <button type="button" class="btn-action" id="btnPrint">
-                🖨️ Imprimir A4
+                Imprimir A4
             </button>
             <button type="button" id="btnNotif" class="btn-action">
-                🔔 <span id="notifText">Ativar Lembretes</span>
+                <span id="notifText">Ativar Lembretes</span>
             </button>
         </div>
     </header>
@@ -929,7 +976,7 @@
     <div class="next-holiday-card" id="nextCard">
         <div class="hero-top">
             <div>
-                <div class="next-label">⚡ Próximo Feriado Oficial</div>
+                <div class="next-label">Próximo Feriado Oficial</div>
                 <div class="next-title" id="nextTitle">Carregando...</div>
                 <div class="next-date" id="nextDate"></div>
             </div>
@@ -950,8 +997,8 @@
     </div>
 
     <nav class="tabs" id="tabsNav">
-        <button type="button" class="tab-btn active" data-tab="lista">📋 Consulta Rápida</button>
-        <button type="button" class="tab-btn" data-tab="calendario"><span id="tabCalLabel">📅 Calendário Completo 2026</span></button>
+        <button type="button" class="tab-btn active" data-tab="lista">Consulta Rápida</button>
+        <button type="button" class="tab-btn" data-tab="calendario"><span id="tabCalLabel">Calendário Completo 2026</span></button>
     </nav>
 
     <!-- ABA 1: CONSULTA RÁPIDA -->
@@ -962,11 +1009,11 @@
                 <span class="kbd-hint">Tecla /</span>
             </div>
             <div class="filter-pills" id="filterPills">
-                <button type="button" class="pill active" data-cat="todos">✨ Todos (<span id="countTodos">16</span>)</button>
-                <button type="button" class="pill" data-cat="nacional">🇧🇷 Nacionais</button>
-                <button type="button" class="pill" data-cat="estadual">🌳 Amazonas</button>
-                <button type="button" class="pill" data-cat="municipal">🏙️ Manaus</button>
-                <button type="button" class="pill" data-cat="emenda">🔥 Feriadões / Emendas</button>
+                <button type="button" class="pill active" data-cat="todos">Todos (<span id="countTodos">16</span>)</button>
+                <button type="button" class="pill" data-cat="nacional">Nacionais</button>
+                <button type="button" class="pill" data-cat="estadual">Amazonas</button>
+                <button type="button" class="pill" data-cat="municipal">Manaus</button>
+                <button type="button" class="pill" data-cat="emenda">Feriadões / Emendas</button>
             </div>
         </div>
         <div class="holiday-list" id="holidayList"></div>
@@ -982,7 +1029,7 @@
                 <div class="legend-item"><span class="legend-dot" style="background: var(--badge-est-bg); border: 1px solid var(--badge-est-text);"></span> Estadual (AM)</div>
                 <div class="legend-item"><span class="legend-dot" style="background: var(--badge-mun-bg); border: 1px solid var(--badge-mun-text);"></span> Municipal (Manaus)</div>
             </div>
-            <span style="color: var(--text-secondary); font-weight: 600;">💡 Clique em qualquer feriado para criar lembrete</span>
+            <span style="color: var(--text-secondary); font-weight: 600;">Clique em qualquer dia para ver detalhes ou adicionar uma nota</span>
         </div>
         <div class="calendar-grid" id="calendarGrid"></div>
     </section>
@@ -994,13 +1041,23 @@
             <button type="button" class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
         </div>
         <div class="modal-body">
-            <div class="modal-row"><strong>Data:</strong> <span id="modalDate"></span></div>
-            <div class="modal-row"><strong>Abrangência:</strong> <span id="modalScope"></span></div>
-            <div class="modal-row"><strong>Base Legal:</strong> <span id="modalLaw"></span></div>
-            <div class="modal-row"><strong>Status:</strong> <span id="modalStatus"></span></div>
-            <div class="modal-actions">
-                <button type="button" class="btn-primary" id="btnDownloadIcs">📅 Salvar Lembrete (.ics)</button>
-                <button type="button" class="btn-action" id="btnCopyInfo">📋 Copiar</button>
+            <div class="modal-holiday" id="modalHoliday">
+                <div class="modal-row"><strong>Data:</strong> <span id="modalDate"></span></div>
+                <div class="modal-row"><strong>Abrangência:</strong> <span id="modalScope"></span></div>
+                <div class="modal-row"><strong>Base Legal:</strong> <span id="modalLaw"></span></div>
+                <div class="modal-row"><strong>Status:</strong> <span id="modalStatus"></span></div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-primary" id="btnDownloadIcs">Salvar Lembrete (.ics)</button>
+                    <button type="button" class="btn-action" id="btnCopyInfo">Copiar</button>
+                </div>
+            </div>
+            <div class="notes-block">
+                <div class="notes-title">Notas do dia</div>
+                <ul class="notes-list" id="notesList"></ul>
+                <textarea id="noteInput" rows="3" maxlength="500" placeholder="Escreva uma nota para este dia"></textarea>
+                <div class="modal-actions">
+                    <button type="button" class="btn-primary" id="btnAddNote">Adicionar nota</button>
+                </div>
             </div>
         </div>
     </dialog>
@@ -1051,10 +1108,17 @@
             const DIAS_CURTOS = ["D", "S", "T", "Q", "Q", "S", "S"];
 
             let filtroAtual = "todos";
+            const lerPref = (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } };
+            const salvarPref = (k, v) => { try { localStorage.setItem(k, v); return true; } catch (_) { return false; } };
+            const TEMAS = Object.freeze(["papel", "floresta", "grafite", "rionegro"]);
+            const CHAVE_NOTAS = "feriados_notas";
+            let notas = {};
+            let diaSelecionado = null;
             let calendarioAno = null;
             const ANOS = Object.freeze([2026, 2027]);
             const anoHoje = new Date().getFullYear();
-            let anoAtual = ANOS.includes(anoHoje) ? anoHoje : (anoHoje > ANOS[ANOS.length - 1] ? ANOS[ANOS.length - 1] : ANOS[0]);
+            const anoPref = +lerPref("feriados_ano");
+            let anoAtual = ANOS.includes(anoPref) ? anoPref : (ANOS.includes(anoHoje) ? anoHoje : (anoHoje > ANOS[ANOS.length - 1] ? ANOS[ANOS.length - 1] : ANOS[0]));
             let itensCache = [];
             let feriadoSelecionado = null;
             let toastTimer = null;
@@ -1084,19 +1148,123 @@
                 return `Em ${diffDias} dias`;
             }
 
+            function carregarNotas() {
+                try {
+                    const r = JSON.parse(lerPref(CHAVE_NOTAS) || "{}");
+                    notas = (r && typeof r === "object") ? r : {};
+                } catch (_) { notas = {}; }
+            }
+
+            function salvarNotas() {
+                if (!salvarPref(CHAVE_NOTAS, JSON.stringify(notas))) mostrarToast("Não foi possível salvar neste navegador");
+            }
+
+            function atualizarIndicadoresNotas() {
+                document.querySelectorAll(".day-cell[data-iso]").forEach((c) => {
+                    const n = notas[c.dataset.iso];
+                    c.classList.toggle("has-note", !!(n && n.length));
+                });
+                for (let i = 0; i < itensCache.length; i++) {
+                    const item = itensCache[i];
+                    const span = item.el.querySelector(".note-count");
+                    if (!span) continue;
+                    const n = (notas[item.iso] || []).length;
+                    span.hidden = n === 0;
+                    span.textContent = n === 1 ? "1 nota" : `${n} notas`;
+                }
+            }
+
+            function renderizarNotas() {
+                const ul = document.getElementById("notesList");
+                ul.textContent = "";
+                const lista = notas[diaSelecionado] || [];
+                if (!lista.length) {
+                    const li = document.createElement("li");
+                    li.className = "notes-empty";
+                    li.style.cssText = "background:none;border:none;padding:0";
+                    li.textContent = "Nenhuma nota neste dia.";
+                    ul.appendChild(li);
+                    return;
+                }
+                lista.forEach((n) => {
+                    const li = document.createElement("li");
+                    const span = document.createElement("span");
+                    span.textContent = n.t;
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "note-del";
+                    btn.dataset.id = n.id;
+                    btn.setAttribute("aria-label", "Remover nota");
+                    btn.textContent = "✕";
+                    li.append(span, btn);
+                    ul.appendChild(li);
+                });
+            }
+
+            function abrirDia(iso, idx) {
+                diaSelecionado = iso;
+                const f = (idx !== null && idx !== undefined) ? FERIADOS[idx] : null;
+                feriadoSelecionado = f;
+                const bloco = document.getElementById("modalHoliday");
+                bloco.hidden = !f;
+                bloco.style.display = f ? "" : "none";
+
+                if (f) {
+                    const diffDias = Math.round((parseDataLocal(f.d).getTime() - getHojeLocal().getTime()) / 86400000);
+                    document.getElementById("modalTitle").textContent = f.n;
+                    document.getElementById("modalDate").textContent = `${formatarCompleta(f.d)} (${f.w})`;
+                    document.getElementById("modalScope").textContent = f.e;
+                    document.getElementById("modalLaw").textContent = f.o;
+                    document.getElementById("modalStatus").textContent = diffDias < 0 ? `Já ocorreu em ${f.d.slice(0, 4)}` : formatarTempoRelativo(diffDias);
+                } else {
+                    const dt = parseDataLocal(iso);
+                    const sem = dt.toLocaleDateString("pt-BR", { weekday: "long" });
+                    document.getElementById("modalTitle").textContent = `${sem.charAt(0).toUpperCase()}${sem.slice(1)}, ${formatarCompleta(iso)}`;
+                }
+
+                document.getElementById("noteInput").value = "";
+                renderizarNotas();
+                document.getElementById("holidayModal").showModal();
+            }
+
             function abrirModalFeriado(idx) {
                 const f = FERIADOS[idx];
-                if (!f) return;
-                feriadoSelecionado = f;
+                if (f) abrirDia(f.d, idx);
+            }
 
-                const diffDias = Math.round((parseDataLocal(f.d).getTime() - getHojeLocal().getTime()) / 86400000);
-                document.getElementById("modalTitle").textContent = f.n;
-                document.getElementById("modalDate").textContent = `${formatarCompleta(f.d)} (${f.w})`;
-                document.getElementById("modalScope").textContent = f.e;
-                document.getElementById("modalLaw").textContent = f.o;
-                document.getElementById("modalStatus").textContent = diffDias < 0 ? `Já ocorreu em ${f.d.slice(0, 4)}` : formatarTempoRelativo(diffDias);
+            function adicionarNota() {
+                const campo = document.getElementById("noteInput");
+                const texto = campo.value.trim();
+                if (!texto || !diaSelecionado) { mostrarToast("Escreva algo antes de adicionar"); return; }
+                if (!notas[diaSelecionado]) notas[diaSelecionado] = [];
+                notas[diaSelecionado].push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), t: texto });
+                salvarNotas();
+                campo.value = "";
+                renderizarNotas();
+                atualizarIndicadoresNotas();
+                mostrarToast("Nota adicionada");
+            }
 
-                document.getElementById("holidayModal").showModal();
+            function removerNota(id) {
+                const lista = (notas[diaSelecionado] || []).filter((n) => n.id !== id);
+                if (lista.length) notas[diaSelecionado] = lista; else delete notas[diaSelecionado];
+                salvarNotas();
+                renderizarNotas();
+                atualizarIndicadoresNotas();
+                mostrarToast("Nota removida");
+            }
+
+            function aplicarTema(t, salvar) {
+                if (!TEMAS.includes(t)) t = "papel";
+                document.documentElement.setAttribute("data-tema", t);
+                document.querySelectorAll(".theme-dot").forEach((b) => {
+                    const ativo = b.dataset.tema === t;
+                    b.classList.toggle("active", ativo);
+                    b.setAttribute("aria-checked", ativo ? "true" : "false");
+                });
+                const meta = document.getElementById("metaTheme");
+                if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue("--bg-color").trim();
+                if (salvar) salvarPref("feriados_tema", t);
             }
 
             // Gera arquivo .ICS nativo para importar lembrete no Calendário/Outlook/Thunderbird
@@ -1135,7 +1303,7 @@
                 a.click();
                 a.remove();
                 setTimeout(() => URL.revokeObjectURL(url), 1000);
-                mostrarToast("📅 Lembrete .ics baixado!");
+                mostrarToast("Lembrete .ics baixado!");
             }
 
             function inicializarLista() {
@@ -1155,10 +1323,10 @@
                     const indiceBusca = normalizarTexto(`${f.n} ${f.e} ${f.o} ${f.w} ${mesNome} ${formatarCurta(f.d)} ${f.em ? "emenda feriadao prolongado" : ""}`);
                     const tagEmenda = f.em ? `<span class="tag-emenda">Feriadão</span>` : "";
 
-                    div.innerHTML = `<div class="date-col"><div class="date-day">${formatarCurta(f.d)}</div><div class="date-weekday">${f.w.split("-")[0]}</div></div><div class="info-col"><div class="holiday-name">${f.n}${tagEmenda}</div><div class="holiday-note">${f.o}</div></div><div class="right-col"><span class="badge ${getBadgeClass(f.c)}">${f.e}</span><span class="rel-days">${formatarTempoRelativo(diffDias)}</span></div>`;
+                    div.innerHTML = `<div class="date-col"><div class="date-day">${formatarCurta(f.d)}</div><div class="date-weekday">${f.w.split("-")[0]}</div></div><div class="info-col"><div class="holiday-name">${f.n}${tagEmenda}<span class="note-count" hidden></span></div><div class="holiday-note">${f.o}</div></div><div class="right-col"><span class="badge ${getBadgeClass(f.c)}">${f.e}</span><span class="rel-days">${formatarTempoRelativo(diffDias)}</span></div>`;
                     frag.appendChild(div);
 
-                    return { el: div, cat: f.c, em: f.em, ano: +f.d.slice(0, 4), search: indiceBusca };
+                    return { el: div, iso: f.d, cat: f.c, em: f.em, ano: +f.d.slice(0, 4), search: indiceBusca };
                 });
 
                 container.appendChild(frag);
@@ -1214,12 +1382,13 @@
                         if (dow === 0 || dow === 6) cls += " weekend";
                         if (ts === hojeTs) cls += " today";
 
-                        let attrs = "";
+                        let attrs = ` data-iso="${iso}" role="button" tabindex="0"`;
+                        if (notas[iso] && notas[iso].length) cls += " has-note";
                         const entry = mapaFeriados[iso];
                         if (entry) {
                             cls += ` feriado ${getCellClass(entry.fer.c)}`;
-                            attrs = ` data-idx="${entry.idx}" title="${entry.fer.n} (${entry.fer.e})"`;
-                            feriadosMes.push(`<div class="month-holiday-line" data-idx="${entry.idx}"><strong>${diaStr}:</strong> ${entry.fer.n}</div>`);
+                            attrs += ` data-idx="${entry.idx}" title="${entry.fer.n} (${entry.fer.e})"`;
+                            feriadosMes.push(`<div class="month-holiday-line" data-iso="${iso}" data-idx="${entry.idx}"><strong>${diaStr}:</strong> ${entry.fer.n}</div>`);
                         }
 
                         diasHtml += `<div class="${cls}"${attrs}>${dia}</div>`;
@@ -1236,6 +1405,7 @@
             }
 
             function alternarAba(aba) {
+                salvarPref("feriados_aba", aba);
                 if (aba === "calendario") garantirCalendarioRenderizado();
                 document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === aba));
                 document.querySelectorAll(".view-section").forEach((s) => s.classList.toggle("active", s.id === `view-${aba}`));
@@ -1284,10 +1454,11 @@
 
             function definirAno(ano) {
                 anoAtual = ano;
+                salvarPref("feriados_ano", String(ano));
                 document.querySelectorAll(".year-btn").forEach((b) => b.classList.toggle("active", +b.dataset.ano === ano));
                 document.getElementById("tituloAno").textContent = `Feriados ${ano} • Manaus / AM`;
                 document.getElementById("printTitulo").textContent = `Calendário Oficial ${ano} • Manaus / Amazonas`;
-                document.getElementById("tabCalLabel").textContent = `📅 Calendário Completo ${ano}`;
+                document.getElementById("tabCalLabel").textContent = `Calendário Completo ${ano}`;
                 document.title = `Feriados e Calendário ${ano} • Manaus / AM`;
                 atualizarProgressoAno();
                 aplicarFiltro();
@@ -1348,8 +1519,8 @@
             });
 
             document.getElementById("calendarGrid").addEventListener("click", (e) => {
-                const target = e.target.closest("[data-idx]");
-                if (target) abrirModalFeriado(+target.dataset.idx);
+                const alvo = e.target.closest("[data-iso]");
+                if (alvo) abrirDia(alvo.dataset.iso, alvo.dataset.idx !== undefined ? +alvo.dataset.idx : null);
             });
 
             // Atalho "/" foca na busca instantaneamente (padrão Firefox/web moderna)
@@ -1359,6 +1530,28 @@
                     alternarAba("lista");
                     document.getElementById("searchInput").focus();
                 }
+            });
+
+            document.getElementById("calendarGrid").addEventListener("keydown", (e) => {
+                if (e.key !== "Enter" && e.key !== " ") return;
+                const alvo = e.target.closest(".day-cell[data-iso]");
+                if (!alvo) return;
+                e.preventDefault();
+                abrirDia(alvo.dataset.iso, alvo.dataset.idx !== undefined ? +alvo.dataset.idx : null);
+            });
+
+            document.getElementById("themeSwitch").addEventListener("click", (e) => {
+                const b = e.target.closest(".theme-dot");
+                if (b) aplicarTema(b.dataset.tema, true);
+            });
+
+            document.getElementById("btnAddNote").addEventListener("click", adicionarNota);
+            document.getElementById("noteInput").addEventListener("keydown", (e) => {
+                if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); adicionarNota(); }
+            });
+            document.getElementById("notesList").addEventListener("click", (e) => {
+                const b = e.target.closest(".note-del");
+                if (b) removerNota(b.dataset.id);
             });
 
             // Controles do Modal
@@ -1374,7 +1567,7 @@
                 if (!feriadoSelecionado) return;
                 const txt = `${feriadoSelecionado.n} — ${formatarCompleta(feriadoSelecionado.d)} (${feriadoSelecionado.w}) • ${feriadoSelecionado.e}`;
                 if (navigator.clipboard) {
-                    navigator.clipboard.writeText(txt).then(() => mostrarToast("📋 Copiado para a área de transferência!"));
+                    navigator.clipboard.writeText(txt).then(() => mostrarToast("Copiado para a área de transferência!"));
                 }
             });
 
@@ -1403,9 +1596,14 @@
             }
 
             // Inicialização
+            carregarNotas();
+            aplicarTema(document.documentElement.getAttribute("data-tema"), false);
             const infoProx = atualizarProximoFeriado();
             inicializarLista();
             definirAno(anoAtual);
+            const abaSalva = lerPref("feriados_aba");
+            if (abaSalva === "calendario" || abaSalva === "lista") alternarAba(abaSalva);
+            atualizarIndicadoresNotas();
             atualizarBotaoNotif();
             dispararNotificacao(infoProx, false);
         })();
