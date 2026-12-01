@@ -1,4 +1,4 @@
-const CACHE = "feriados-2026-2027-v2";
+const CACHE = "feriados-2026-2027-v3";
 const ARQUIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {

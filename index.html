@@ -8,7 +8,7 @@
     <link rel="manifest" href="manifest.webmanifest">
     <meta name="application-name" content="Feriados Manaus 2026–2027">
     <meta name="theme-color" id="metaTheme" content="#f5f2ea">
-    <script>(function(){try{var t=localStorage.getItem("feriados_tema");if(["papel","floresta","grafite","rionegro"].indexOf(t)<0){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"grafite":"papel";}document.documentElement.setAttribute("data-tema",t);}catch(e){}})();</script>
+    <script>(function(){try{var t=localStorage.getItem("feriados_tema");if(["papel","floresta","rosa","grafite","rionegro"].indexOf(t)<0){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"grafite":"papel";}document.documentElement.setAttribute("data-tema",t);}catch(e){}})();</script>
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Feriados Manaus">
@@ -39,6 +39,18 @@
             --badge-mun-bg: #f5e7d8; --badge-mun-text: #94491a;
             --weekend-text: #9aa59d; --today-ring: #2c6249;
             --card-shadow: 0 1px 2px rgba(31, 42, 36, 0.08);
+        }
+        :root[data-tema="rosa"] {
+            color-scheme: light;
+            --bg-color: #fbf1f3; --card-bg: #fffafb; --text-primary: #2e1f24; --text-secondary: #7a6068; --border: #efd9de;
+            --accent: #b83e66; --accent-rgb: 184, 62, 102; --on-accent: #ffffff;
+            --hero-bg: #b83e66; --hero-text: #ffffff; --hero-bar: #ffd9e3;
+            --warn: #a8641a; --warn-text: #ffffff;
+            --badge-nac-bg: #e4ebf4; --badge-nac-text: #25507f;
+            --badge-est-bg: #e2eee5; --badge-est-text: #2a6640;
+            --badge-mun-bg: #f5e7d8; --badge-mun-text: #94491a;
+            --weekend-text: #b39aa1; --today-ring: #b83e66;
+            --card-shadow: 0 1px 2px rgba(46, 31, 36, 0.08);
         }
         :root[data-tema="grafite"] {
             color-scheme: dark;
@@ -903,6 +915,7 @@
         }
         .theme-dot[data-tema="papel"] { background: linear-gradient(135deg, #f5f2ea 50%, #9a4a24 50%); }
         .theme-dot[data-tema="floresta"] { background: linear-gradient(135deg, #eff2ec 50%, #2c6249 50%); }
+        .theme-dot[data-tema="rosa"] { background: linear-gradient(135deg, #fbf1f3 50%, #b83e66 50%); }
         .theme-dot[data-tema="grafite"] { background: linear-gradient(135deg, #16181b 50%, #e0b050 50%); }
         .theme-dot[data-tema="rionegro"] { background: linear-gradient(135deg, #0f1b20 50%, #6fc3b2 50%); }
         .theme-dot.active { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -961,6 +974,7 @@
             <div class="theme-switch" id="themeSwitch" role="radiogroup" aria-label="Tema">
                 <button type="button" class="theme-dot" data-tema="papel" role="radio" aria-checked="false" aria-label="Tema Papel" title="Papel"></button>
                 <button type="button" class="theme-dot" data-tema="floresta" role="radio" aria-checked="false" aria-label="Tema Floresta" title="Floresta"></button>
+                <button type="button" class="theme-dot" data-tema="rosa" role="radio" aria-checked="false" aria-label="Tema Rosa" title="Rosa"></button>
                 <button type="button" class="theme-dot" data-tema="grafite" role="radio" aria-checked="false" aria-label="Tema Grafite" title="Grafite"></button>
                 <button type="button" class="theme-dot" data-tema="rionegro" role="radio" aria-checked="false" aria-label="Tema Rio Negro" title="Rio Negro"></button>
             </div>
@@ -1110,7 +1124,7 @@
             let filtroAtual = "todos";
             const lerPref = (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } };
             const salvarPref = (k, v) => { try { localStorage.setItem(k, v); return true; } catch (_) { return false; } };
-            const TEMAS = Object.freeze(["papel", "floresta", "grafite", "rionegro"]);
+            const TEMAS = Object.freeze(["papel", "floresta", "rosa", "grafite", "rionegro"]);
             const CHAVE_NOTAS = "feriados_notas";
             let notas = {};
             let diaSelecionado = null;
